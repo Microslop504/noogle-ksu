@@ -24,6 +24,8 @@
         <permission name="android.permission.WATCH_APPOPS"/>
         <permission name="android.permission.INTERACT_ACROSS_PROFILES"/>
         <permission name="android.permission.INTERACT_ACROSS_USERS"/>
+        <permission name="android.permission.ACTIVITY_RECOGNITION"/>
+        <permission name="com.google.android.gms.permission.ACTIVITY_RECOGNITION"/>
     </privapp-permissions>
 
     <privapp-permissions package="com.android.vending">
