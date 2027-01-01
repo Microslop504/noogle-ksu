@@ -7,6 +7,7 @@ com.google.android.gms permission android.permission.ACCESS_COARSE_LOCATION
 com.google.android.gms permission android.permission.ACCESS_FINE_LOCATION
 com.google.android.gms permission android.permission.ACCESS_NETWORK_STATE
 com.google.android.gms permission android.permission.ACCESS_WIFI_STATE
+com.google.android.gms permission android.permission.ACTIVITY_RECOGNITION
 com.google.android.gms permission android.permission.AUTHENTICATE_ACCOUNTS
 com.google.android.gms permission android.permission.BLUETOOTH
 com.google.android.gms permission android.permission.BLUETOOTH_ADMIN
@@ -54,6 +55,7 @@ com.google.android.gms permission android.permission.WAKE_LOCK
 com.google.android.gms permission android.permission.WATCH_APPOPS
 com.google.android.gms permission android.permission.WRITE_EXTERNAL_STORAGE
 com.google.android.gms permission android.permission.WRITE_SYNC_SETTINGS
+com.google.android.gms permission com.google.android.gms.permission.ACTIVITY_RECOGNITION
 com.google.android.gms permission com.google.android.c2dm.permission.RECEIVE
 com.google.android.gms permission com.google.android.c2dm.permission.SEND
 com.google.android.gms permission com.google.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
